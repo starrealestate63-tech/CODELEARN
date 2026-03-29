@@ -1,0 +1,22 @@
+{
+  "name": "claude-test-app",
+  "version": "1.0.0",
+  "description": "Claude AI Test Application",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "cls": "^0.1.5"
+  }
+}
